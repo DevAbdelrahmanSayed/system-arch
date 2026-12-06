@@ -1,0 +1,5 @@
+# only the homework goes to GitHub
+/*
+!/.gitignore
+!/README.md
+!/01-url-shortener/

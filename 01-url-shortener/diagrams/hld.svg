@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="290 170 1430 720" width="1430" height="720"><rect x="290" y="170" width="1430" height="720" fill="#fff"/>
+<defs><marker id="m1971c2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10" fill="none" stroke="#1971c2" stroke-width="1.5"/></marker><marker id="m1e1e1e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10" fill="none" stroke="#1e1e1e" stroke-width="1.5"/></marker><marker id="m2f9e44" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10" fill="none" stroke="#2f9e44" stroke-width="1.5"/></marker></defs>
+<ellipse cx="407.905" cy="273.735" rx="82.275" ry="61.895" fill="none" stroke="#1e1e1e" stroke-width="2"/>
+<ellipse cx="1110.0" cy="275.0" rx="150.0" ry="70.0" fill="none" stroke="#1e1e1e" stroke-width="2"/>
+<rect x="725" y="440" width="770" height="205" rx="10" fill="none" stroke="#1e1e1e" stroke-width="2"/>
+<ellipse cx="860.0" cy="560.0" rx="115.0" ry="65.0" fill="none" stroke="#1e1e1e" stroke-width="2"/>
+<ellipse cx="1110.0" cy="560.0" rx="115.0" ry="65.0" fill="none" stroke="#1e1e1e" stroke-width="2"/>
+<ellipse cx="1360.0" cy="560.0" rx="115.0" ry="65.0" fill="none" stroke="#1e1e1e" stroke-width="2"/>
+<ellipse cx="950.0" cy="800.0" rx="110.0" ry="60.0" fill="none" stroke="#1e1e1e" stroke-width="2"/>
+<ellipse cx="1270.0" cy="800.0" rx="110.0" ry="60.0" fill="none" stroke="#1e1e1e" stroke-width="2"/>
+<line x1="492" y1="252" x2="960" y2="252" stroke="#1971c2" stroke-width="2" marker-end="url(#m1971c2)"/>
+<ellipse cx="560.0" cy="252.0" rx="15.0" ry="15.0" fill="#ffffff" stroke="#1971c2" stroke-width="2"/>
+<line x1="492" y1="296" x2="960" y2="296" stroke="#2f9e44" stroke-width="2" marker-end="url(#m2f9e44)"/>
+<ellipse cx="560.0" cy="296.0" rx="15.0" ry="15.0" fill="#ffffff" stroke="#2f9e44" stroke-width="2"/>
+<line x1="1085" y1="350" x2="1085" y2="435" stroke="#1971c2" stroke-width="2" marker-end="url(#m1971c2)"/>
+<ellipse cx="1085.0" cy="392.0" rx="15.0" ry="15.0" fill="#ffffff" stroke="#1971c2" stroke-width="2"/>
+<line x1="1135" y1="350" x2="1135" y2="435" stroke="#2f9e44" stroke-width="2" marker-end="url(#m2f9e44)"/>
+<ellipse cx="1135.0" cy="392.0" rx="15.0" ry="15.0" fill="#ffffff" stroke="#2f9e44" stroke-width="2"/>
+<line x1="950" y1="650" x2="950" y2="735" stroke="#2f9e44" stroke-width="2" marker-end="url(#m2f9e44)"/>
+<ellipse cx="950.0" cy="692.0" rx="15.0" ry="15.0" fill="#ffffff" stroke="#2f9e44" stroke-width="2"/>
+<line x1="1240" y1="650" x2="1240" y2="736" stroke="#1971c2" stroke-width="2" marker-end="url(#m1971c2)"/>
+<ellipse cx="1240.0" cy="693.0" rx="15.0" ry="15.0" fill="#ffffff" stroke="#1971c2" stroke-width="2"/>
+<line x1="1300" y1="650" x2="1300" y2="736" stroke="#2f9e44" stroke-width="2" marker-end="url(#m2f9e44)"/>
+<ellipse cx="1300.0" cy="693.0" rx="15.0" ry="15.0" fill="#ffffff" stroke="#2f9e44" stroke-width="2"/>
+<line x1="1330" y1="215" x2="1380" y2="215" stroke="#1971c2" stroke-width="2" marker-end="url(#m1971c2)"/>
+<line x1="1330" y1="255" x2="1380" y2="255" stroke="#2f9e44" stroke-width="2" marker-end="url(#m2f9e44)"/>
+<ellipse cx="1580.0" cy="800.0" rx="100.0" ry="50.0" fill="none" stroke="#1e1e1e" stroke-width="2"/>
+<line x1="1386" y1="800" x2="1474" y2="800" stroke="#1e1e1e" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#m1e1e1e)"/>
+<text x="407.905" y="273.735" font-family="Comic Sans MS, Chalkboard, sans-serif" font-size="32.4" fill="#1e1e1e" text-anchor="middle" dominant-baseline="central">user</text>
+<text x="1110.0" y="257.5" font-family="Comic Sans MS, Chalkboard, sans-serif" font-size="25.2" fill="#1e1e1e" text-anchor="middle" dominant-baseline="central">Load Balancer</text>
+<text x="1110.0" y="292.5" font-family="Comic Sans MS, Chalkboard, sans-serif" font-size="25.2" fill="#1e1e1e" text-anchor="middle" dominant-baseline="central">(nginx)</text>
+<text x="829.7" y="468.0" font-family="Comic Sans MS, Chalkboard, sans-serif" font-size="25.2" fill="#1e1e1e" text-anchor="middle" dominant-baseline="central">App Servers</text>
+<text x="860.0" y="560.0" font-family="Comic Sans MS, Chalkboard, sans-serif" font-size="19.8" fill="#1e1e1e" text-anchor="middle" dominant-baseline="central">App Server 1</text>
+<text x="1110.0" y="560.0" font-family="Comic Sans MS, Chalkboard, sans-serif" font-size="19.8" fill="#1e1e1e" text-anchor="middle" dominant-baseline="central">App Server 2</text>
+<text x="1360.0" y="560.0" font-family="Comic Sans MS, Chalkboard, sans-serif" font-size="19.8" fill="#1e1e1e" text-anchor="middle" dominant-baseline="central">App Server N</text>
+<text x="950.0" y="800.0" font-family="Comic Sans MS, Chalkboard, sans-serif" font-size="28.8" fill="#1e1e1e" text-anchor="middle" dominant-baseline="central">Cache</text>
+<text x="1270.0" y="800.0" font-family="Comic Sans MS, Chalkboard, sans-serif" font-size="28.8" fill="#1e1e1e" text-anchor="middle" dominant-baseline="central">Database</text>
+<text x="560.0" y="252.0" font-family="Comic Sans MS, Chalkboard, sans-serif" font-size="16.2" fill="#1971c2" text-anchor="middle" dominant-baseline="central">1</text>
+<text x="725.0" y="228.0" font-family="Comic Sans MS, Chalkboard, sans-serif" font-size="18.0" fill="#1971c2" text-anchor="middle" dominant-baseline="central">POST /urls</text>
+<text x="560.0" y="296.0" font-family="Comic Sans MS, Chalkboard, sans-serif" font-size="16.2" fill="#2f9e44" text-anchor="middle" dominant-baseline="central">1</text>
+<text x="725.0" y="320.0" font-family="Comic Sans MS, Chalkboard, sans-serif" font-size="18.0" fill="#2f9e44" text-anchor="middle" dominant-baseline="central">GET /my-shop</text>
+<text x="1085.0" y="392.0" font-family="Comic Sans MS, Chalkboard, sans-serif" font-size="16.2" fill="#1971c2" text-anchor="middle" dominant-baseline="central">2</text>
+<text x="1135.0" y="392.0" font-family="Comic Sans MS, Chalkboard, sans-serif" font-size="16.2" fill="#2f9e44" text-anchor="middle" dominant-baseline="central">2</text>
+<text x="950.0" y="692.0" font-family="Comic Sans MS, Chalkboard, sans-serif" font-size="16.2" fill="#2f9e44" text-anchor="middle" dominant-baseline="central">3</text>
+<text x="1240.0" y="693.0" font-family="Comic Sans MS, Chalkboard, sans-serif" font-size="16.2" fill="#1971c2" text-anchor="middle" dominant-baseline="central">3</text>
+<text x="1300.0" y="693.0" font-family="Comic Sans MS, Chalkboard, sans-serif" font-size="16.2" fill="#2f9e44" text-anchor="middle" dominant-baseline="central">4</text>
+<text x="1350.0" y="693.0" font-family="Comic Sans MS, Chalkboard, sans-serif" font-size="16.2" fill="#2f9e44" text-anchor="middle" dominant-baseline="central">miss</text>
+<text x="1430.0" y="215.0" font-family="Comic Sans MS, Chalkboard, sans-serif" font-size="19.8" fill="#1971c2" text-anchor="middle" dominant-baseline="central">create</text>
+<text x="1440.0" y="255.0" font-family="Comic Sans MS, Chalkboard, sans-serif" font-size="19.8" fill="#2f9e44" text-anchor="middle" dominant-baseline="central">redirect</text>
+<text x="1580.0" y="800.0" font-family="Comic Sans MS, Chalkboard, sans-serif" font-size="25.2" fill="#1e1e1e" text-anchor="middle" dominant-baseline="central">Replica</text>
+<text x="1430.0" y="778.0" font-family="Comic Sans MS, Chalkboard, sans-serif" font-size="16.2" fill="#1e1e1e" text-anchor="middle" dominant-baseline="central">sync</text>
+</svg>
