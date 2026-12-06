@@ -63,7 +63,7 @@ out = 4,000 × 500 B        = 2 MB/s
 
 ## 3. High-Level Design
 
-![HLD diagram](diagrams/hld.png)
+![HLD diagram](diagrams/hld.svg)
 
 ### Components
 
