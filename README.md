@@ -6,4 +6,4 @@ My system design homework.
 |---|---|
 | 01 | [URL Shortener (HLD)](01-url-shortener) |
 | 02 | [OOP: The 4 Pillars](02-oop) |
-| 03 | [SOLID Principles (S, O)](03-solid-principles) |
+| 03 | [SOLID Principles](03-solid-principles) |
